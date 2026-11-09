@@ -1,0 +1,3 @@
+node_modules/
+test/live/*.png
+.DS_Store

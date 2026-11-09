@@ -1,0 +1,21 @@
+{
+  "name": "mincart-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds the cheapest cart that clears a store's coupon threshold, and adds it.",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "test": "tsx --test test/*.test.ts",
+    "check": "tsc --noEmit && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.0.287",
+    "@types/node": "^22.10.5",
+    "esbuild": "0.25.0",
+    "playwright": "^1.63.0",
+    "tsx": "4.19.2",
+    "typescript": "5.7.3"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "MinCart",
+  "version": "0.1.0",
+  "description": "Works out the cheapest cart that still unlocks a store's coupon, and adds it.",
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "dist/background.js"
+  },
+  "action": {
+    "default_title": "MinCart: find the cheapest way to unlock this store's offer",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
